@@ -1,12 +1,10 @@
-require 'json'
-
-package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
+# NOTE: CocoaPods trunk is read-only. This is the last CocoaPods config for this pod (last published: 5.1.0). New releases ship via Swift Package Manager only.
 
 braze_kit = ['>= 15.0.0', '< 19.0.0']
 rudder_sdk_version = '~> 1.26'
 Pod::Spec.new do |s|
   s.name             = 'Rudder-Braze'
-  s.version          = package['version']
+  s.version          = '5.1.0'
   s.summary          = 'Privacy and Security focused Segment-alternative. Braze Native SDK integration support.'
 
   s.description      = <<-DESC
