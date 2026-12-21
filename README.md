@@ -19,15 +19,17 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 
 2. Rudder-Braze is available through [CocoaPods](https://cocoapods.org) and [Swift Package Manager (SPM)](https://www.swift.org/documentation/package-manager/).
 
+> **Note:** CocoaPods trunk is read-only, so Rudder-Braze is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
+
 ## Cocoapods
 Add the following line to your Podfile and followed by `pod install`:
 
 ```ruby
-pod 'Rudder-Braze', '5.1.0'
+pod 'Rudder-Braze'
 ```
 
 ## Swift Package Manager (SPM)
-You can also add the SDK via Swift Package Mangaer.
+You can also add the SDK via Swift Package Manager.
 
 * Go to **File** -> **Add Package Dependencies...**, as shown:
 
